@@ -1,20 +1,20 @@
-> # NitroSniperGo
+> # LLMs
 
-[![GitHub All Releases](https://img.shields.io/github/downloads/vedza/NitroSniperGo/total?style=flat)](https://github.com/vedza/NitroSniperGo/releases)
-[![Views](https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https://github.com/Vedza/NitroSniperGo&title=Views)](https://github.com/Vedza/NitroSniperGo)  
-[![GitHub release](https://img.shields.io/github/release/Vedzaa/NitroSniperGo.svg?style=flat)](https://github.com/Vedzaa/NitroSniperGo/releases)
-[![Build Status](https://travis-ci.com/Vedza/NitroSniperGo.svg?branch=master)](https://travis-ci.com/Vedza/NitroSniperGo)
+[![GitHub All Releases](https://img.shields.io/github/downloads/vedza/LLMs/total?style=flat)](https://github.com/vedza/LLMs/releases)
+[![Views](https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https://github.com/Vedza/LLMs&title=Views)](https://github.com/Vedza/LLMs)  
+[![GitHub release](https://img.shields.io/github/release/Vedzaa/LLMs.svg?style=flat)](https://github.com/Vedzaa/LLMs/releases)
+[![Build Status](https://travis-ci.com/Vedza/LLMs.svg?branch=master)](https://travis-ci.com/Vedza/LLMs)
 
 <a href="https://www.buymeacoffee.com/Vedza" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/default-orange.png" alt="Buy Me A Coffee" height="32" width="140"></a>
 
-[![Deploy](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy?template=https://github.com/Vedza/NitroSniperGo/tree/heroku)
-<!-- <a href="https://repl.it/github/Vedza/NitroSniperGo" target="_blank"><img src="https://repl.it/badge/github/Vedza/NitroSniperGo" alt="Deploy on Repl.it" height="32" width="160"></a>-->
+[![Deploy](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy?template=https://github.com/Vedza/LLMs/tree/heroku)
+<!-- <a href="https://repl.it/github/Vedza/LLMs" target="_blank"><img src="https://repl.it/badge/github/Vedza/LLMs" alt="Deploy on Repl.it" height="32" width="160"></a>-->
 
 Discord Nitro sniper and Giveaway joiner in Go.
 
 ![Screenshot](screenshot.png)
 
-### ⚠️ I'm not working on it anymore. I will not add any features. Most of the suggestions and more are available in a paid version that is no longer being sold (Maybe it will be in the future). So be careful if someone claims he is selling the updated version, it's probably a scam or a malware.
+# LLMs
 
 #### Features
 
@@ -99,12 +99,12 @@ Edit `settings.json`
 
 You have multiple choices to run the sniper :
 
-- [Deploy on Heroku](https://heroku.com/deploy?template=https://github.com/Vedza/NitroSniperGo/tree/heroku) (Free 24/7)
+- [Deploy on Heroku](https://heroku.com/deploy?template=https://github.com/Vedza/LLMs/tree/heroku) (Free 24/7)
     * Deploy
     * Resources -> enable sniper
     * See logs in More -> View logs
 
-- Download the latest [release](https://github.com/Vedza/NitroSniperGo/releases)
+- Download the latest [release](https://github.com/Vedza/LLMs/releases)
 
 - Using Docker :
 
@@ -116,18 +116,18 @@ You have multiple choices to run the sniper :
      Then run it with your settings :
      - Linux & Powershell
 
-      docker run --rm --name NitroSniperGo -v ${pwd}/settings.json:/app/settings.json nitro-sniper-image
+      docker run --rm --name LLMs -v ${pwd}/settings.json:/app/settings.json nitro-sniper-image
      - Windows Command Line 
      
-      docker run --rm --name NitroSniperGo -v %cd%/settings.json:/app/settings.json nitro-sniper-image
+      docker run --rm --name LLMs -v %cd%/settings.json:/app/settings.json nitro-sniper-image
 - Compile it yourself
   ``` sh
   go mod download
   go build
-  ./NitroSniperGo
+  ./LLMs
   ```
 
- <!-- - [Deploy on Repl.it](https://repl.it/github/Vedza/NitroSniperGo) -->
+ <!-- - [Deploy on Repl.it](https://repl.it/github/Vedza/LLMs) -->
 
 #### How to obtain your token
 
