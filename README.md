@@ -14,7 +14,7 @@ Discord Nitro sniper and Giveaway joiner in Go.
 
 ![Screenshot](screenshot.png)
 
-# KSScreenshotManager
+# CharmBoard
 
 #### Features
 
